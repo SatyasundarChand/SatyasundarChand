@@ -27,7 +27,7 @@ Graduate from OUTR Bhubaneswar actively pursuing Data Analyst and Business Analy
   * Authored DAX measures to evaluate payment distributions, count delayed shipments, and track product review scores.
   * **Key Finding:** SP state led regional sales (5.2M), and credit cards accounted for 75.24% of payments.
 
-* 🐍 **[Python] Python Capstone Project:** [Click here to view repository](https://github.com)
+* 🐍 **[Python] Python Capstone Project:** [Click here to view repository](https://github.com/SatyasundarChand/Python-Capestone-Project))
   * Built a data processing workflow in Jupyter Notebook using Pandas and NumPy to clean and consolidate structured CSV records.
   * Implemented an iterative running-average calculation to impute missing cost values using prior rows.
   * Consolidated three input datasets into a unified table using relational joins (`pd.merge`).
