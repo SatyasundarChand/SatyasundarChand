@@ -36,6 +36,7 @@ Graduate from OUTR Bhubaneswar actively pursuing Data Analyst and Business Analy
 ---
 
 ## 🤝 Let's Connect!
-* 🌐 **LinkedIn Profile:** [www.linkedin.com/in/satyasundarchand](https://linkedin.com)
+* 🌐 **LinkedIn Profile:** [https://www.linkedin.com/in/satyasundarchand/](https://www.linkedin.com/in/satyasundarchand/)
+
 
 
